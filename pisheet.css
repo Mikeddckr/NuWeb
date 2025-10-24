@@ -1,0 +1,243 @@
+ /* These are type selector rules */
+
+ h1 {
+    text-align: center;
+    color: white;
+    background-color: green;
+    border : 2x solid black;
+    margin: auto;
+    width: 35%;
+ }
+
+ h2 {
+    text-align: center;
+    grid-template-columns: auto auto;
+    padding: 10px;
+    margin: auto;
+  }
+ 
+ h3 {
+    text-align: center;
+    color: red;
+ }
+ 
+ h4 {
+    text-align: center;
+    color: green;
+    margin: 0 0 0 -900px;
+ }
+ 
+ h5 {
+    color: cyan;
+ }
+ 
+ h6 {
+    text-align: center;
+    color: lime;
+    background-color: lightgray;
+    font-size: 125%;
+    width: 25%;
+    margin: auto;
+    border: 10px;
+ }
+ 
+ p {
+    text-align: center;
+    font-family: verdana;
+    font-size: 20px;
+    background-color: beige;
+    color: navy;
+    margin: 15px 175px;
+    padding: 10px;
+ }
+ 
+ ul {
+    margin: 10px 120px;
+    font-size: 15px;
+    list-style-type: none;
+ }
+
+ img { 
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+ }
+ 
+ .button {
+    background-color: green;
+    color: white;
+    margin: 15px 564px;
+    text-align: center;
+    display: inline-block;
+    padding: 15px 32px;
+    font-size: 20px;
+    border: solid;
+ }
+ 
+ .header {
+    background-color: violet;
+    padding: 20px;
+    text-align: center;
+ }
+ 
+ .p1 {
+    border: 1px solid black;
+    border-radius: 25px;
+    margin: auto;
+    padding: 10px 40px;
+    width: 50%;
+    background-color: lightblue;
+ }
+ 
+ .p2 {
+    border: 1px solid black;
+    border-radius: 25px;
+    margin: auto;
+    padding: 10px 40px;
+    width: 50%;
+    background-color: lightgreen;
+ }
+
+ .p3 {
+    border: 1px solid black;
+    border-radius: 25px;
+    margin: auto;
+    padding: 10px 40px;
+    width: 50%;
+    background-color: lightgray;
+ }
+ 
+ .p4 {
+    border: 1px solid black;
+    border-radius: 25px;
+    margin: auto;
+    padding: 10px 40px;
+    width: 50%;
+    background-color: violet;
+ }
+ 
+ .p5 {
+    border: 1px solid black;
+    border-radius: 25px;
+    margin: auto;
+    padding: 10px 40px;
+    width: 50%;
+    background-color: plum;
+ }
+ 
+ .p6 {
+    border: 1px solid black;
+    border-radius: 25px;
+    margin: auto;
+    padding: 10px 40px;
+    width: 50%;
+    background-color: salmon;
+ }
+ 
+ .p7 {
+    border: 1px solid black;
+    border-radius: 25px;
+    margin: auto;
+    padding: 10px 40px;
+    width: 50%;
+    background-color: cyan;
+ }
+ 
+.p8 {
+    border: 1px solid black;
+    border-radius: 25px;
+    margin: auto;
+    padding: 10px 40px;
+    width: 50%;
+    background-color: maroon;
+ }
+
+ .p9 {
+    border: 1px solid black;
+    border-radius: 25px;
+    margin: auto;
+    padding: 10px 20px;
+    width: 60%;
+    background-color: beige;
+    font-size: 10px;
+ }
+
+ .p10 {
+    width: 150px;
+    text-align: justify;
+    background-color: blue;
+    color: white;
+    margin: 10px 0px 0px 30px;
+ }
+
+ .phyle {
+   dislay: grid;
+   display-template-columns: 250px 250px;
+   gap: 50px;
+   background-color:aquamarine;
+ } 
+ 
+ .grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+    background-color: lightgray;
+    padding: 10px;
+ }
+ 
+ .grid-item {
+    background-color: lightblue;
+    border: 1px solid black;
+    padding: 20px;
+    font-size: 20px;
+    text-align: center;
+ }
+ 
+  .grid-container2 {
+    display: grid;
+    grid-column-gap: 60px;
+    width: 350px;
+    gap: 100px;
+    background-color: lightgray;
+    grid-template-columns: auto auto;
+    padding: 10px;
+    margin: 0 0;
+  }
+ 
+  .grid-item2 {
+    background-color: lightblue;
+    border: 1px solid black;
+    padding: 20px;
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .mikebox  {
+    display: grid;
+    grid-template-columns: 100px 100px;
+  }
+  
+  .columnl  {
+    float: left;
+    width: 30%;
+  }  
+  
+  .columnr  {
+    float: right;
+    width: 30%;
+  }
+  
+  .pane  {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: lightgray;
+    width: 25%;
+    height: 350px;
+  }
+  
+ 
+  a:link  {
+     text-decoration: none;
+  }
+
